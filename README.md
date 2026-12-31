@@ -3,7 +3,7 @@
 **Think. Create. Execute.**  
 An open-source AI assistant for web and Android.
 
-> THATS A OPEN ACIDO IS REPLACE OPEN JARVIS FROM YOUR DEVICE 
+> Early developer preview. This repository is a starter foundation, not a finished ChatGPT replacement.
 
 ## Stack
 - Frontend: React + Vite
